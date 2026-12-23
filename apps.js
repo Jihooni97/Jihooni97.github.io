@@ -44,16 +44,4 @@ const APPS = [
     device: { ko: 'RunCat Neo를 설치한 Mac', en: 'Macs with RunCat Neo' },
     note: { ko: 'Tiny Loops는 RunCat Neo 개발팀과 제휴하지 않은 독립 프로젝트예요.', en: 'Tiny Loops is an independent project, not affiliated with the RunCat Neo team.' },
   },
-  {
-    name: 'ROLLY',
-    status: 'soon',
-    icon: 'icons/rolly.svg',
-    colors: ['#171414', '#ff9a80', '#2b1511'],
-    text: {
-      ko: '게임 전에 덱을 짜고, 게임하는 동안 옆에 띄워 두는 TFT 보조 앱이에요.',
-      en: 'Plan your TFT deck before a game and keep it in view while you play.',
-    },
-    device: { ko: 'Mac에서 개발 중', en: 'In development on the Mac' },
-    note: { ko: 'ROLLY는 Riot Games가 보증하는 앱이 아니에요.', en: 'ROLLY is not endorsed by Riot Games.' },
-  },
 ];
