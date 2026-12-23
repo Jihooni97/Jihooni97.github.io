@@ -1,0 +1,66 @@
+:root{color-scheme:light;--text:#16181f;--soft:#3a3e4b;--dim:#5c6070;--pale:#eceef3;
+font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI",system-ui,sans-serif;background:#fff;color:var(--text)}
+*{box-sizing:border-box}
+body,h1,h2,p,ul{margin:0}
+body{word-break:keep-all;line-height:1.55}
+ul{padding:0;list-style:none}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+svg,img,canvas{display:block}
+canvas{image-rendering:pixelated}
+:focus-visible{outline:3px solid #3a5fd9;outline-offset:4px}
+.wrap{width:min(1120px,89%);margin-inline:auto}
+
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 30px;padding:26px 0}
+h1 svg{height:28px;width:auto}
+.controls,.languages{display:flex;align-items:center}
+.controls{gap:4px 18px;font-size:15px;font-weight:600}
+.languages button{padding:6px 10px;border-radius:99px;color:var(--dim)}
+.languages button:hover{color:var(--text)}
+.languages [aria-pressed=true]{background:var(--pale);color:var(--text)}
+#motion,.github{padding:6px 0}
+#motion:hover,.github:hover{text-decoration:underline;text-underline-offset:4px}
+.tagline{font-size:clamp(34px,5vw,62px);font-weight:800;letter-spacing:-.035em;line-height:1.18;padding:clamp(24px,3.4vw,48px) 0 clamp(34px,4vw,56px);text-wrap:balance}
+
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:52px clamp(28px,4vw,56px)}
+.app{display:flex;flex-direction:column;align-items:flex-start;max-width:420px}
+.icon{position:relative;width:min(100%,290px);aspect-ratio:1;border-radius:23%;overflow:hidden;box-shadow:0 18px 34px -14px color-mix(in srgb,var(--shadow) 75%,transparent);transition:transform .2s}
+a.icon:hover{transform:translateY(-6px)}
+/* Keeps a white icon visible on the white page. */
+.icon::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px #0000001f}
+.icon>*{width:100%;height:100%}
+.words{display:flex;flex-direction:column;align-items:flex-start;flex:1;width:100%;min-width:0}
+h2{font-size:28px;letter-spacing:-.025em;line-height:1.2;margin:28px 0 8px}
+.app p{font-size:17px;color:var(--soft)}
+.app .facts{font-size:15px;font-weight:600;color:var(--dim);margin:12px 0 18px}
+.open,.wait{margin-top:auto;border-radius:99px;font-weight:700;font-size:16px;padding:10px 20px}
+.open{background:var(--text);color:#fff;transition:background-color .15s,color .15s}
+.open:hover{background:var(--color);color:var(--ink)}
+.wait{background:var(--pale);color:#4b4f5e}
+
+/* More than four apps: smaller icons in up to four columns, a list on phones. */
+.many{grid-template-columns:repeat(4,minmax(0,1fr));gap:56px 36px}
+.many .icon{width:min(100%,168px)}
+.many h2{font-size:23px;margin:22px 0 6px}
+.many .app p{font-size:16px}
+.many .app .facts{font-size:14px;margin:10px 0 16px}
+.many .open,.many .wait{font-size:15px;padding:8px 17px}
+
+#walk{width:100%;height:80px;margin-top:64px}
+footer{background:var(--text);color:#fff;padding:32px 0 40px}
+.maker{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:baseline}
+.maker h2{font-size:20px;margin:0}
+.maker a{font-weight:700;text-decoration:underline;text-underline-offset:4px}
+#notes{color:#b4b8c6;font-size:14px;margin-top:18px;max-width:62em}
+
+@media(max-width:1000px){.many{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.many{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){
+  .icon{width:200px}
+  .apps{gap:56px}
+  .many{grid-template-columns:1fr;gap:34px}
+  .many .app{flex-direction:row;gap:18px;max-width:none}
+  .many .icon{width:84px;flex:none}
+  .many h2{margin-top:0;font-size:21px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
