@@ -8,6 +8,7 @@
 // colors  [shadow under the icon, button when pointed at, its text]
 // text    one or two sentences about what the app does
 // device  what it runs on
+// trial   optional link to a test version for another system: its page, link text and state
 // note    optional small print at the bottom of the page
 const APPS = [
   {
@@ -22,6 +23,11 @@ const APPS = [
       en: 'Shows in the menu bar what Claude Code and Codex are doing, and when it is your turn. Free and open source.',
     },
     device: { ko: 'Apple 칩 Mac', en: 'Macs with an Apple chip' },
+    trial: {
+      page: 'https://github.com/Jihooni97/DotCrew/releases/tag/v0.1.0-windows-trial',
+      text: { ko: 'Windows 시험판', en: 'Windows trial' },
+      state: { ko: '실제 PC에서는 아직 확인 전', en: 'not yet tested on real PCs' },
+    },
     note: { ko: 'DotCrew는 Anthropic, OpenAI와 관계없는 앱이에요.', en: 'DotCrew is not affiliated with Anthropic or OpenAI.' },
   },
   {

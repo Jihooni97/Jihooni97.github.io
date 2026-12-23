@@ -33,6 +33,8 @@ a.icon:hover{transform:translateY(-6px)}
 h2{font-size:28px;letter-spacing:-.025em;line-height:1.2;margin:28px 0 8px}
 .app p{font-size:17px;color:var(--soft)}
 .app .facts{font-size:15px;font-weight:600;color:var(--dim);margin:12px 0 18px}
+.app .words .facts+.facts{margin-top:-14px}
+.facts a{color:var(--text);text-decoration:underline;text-underline-offset:4px}
 .open,.wait{margin-top:auto;border-radius:99px;font-weight:700;font-size:16px;padding:10px 20px}
 .open{background:var(--text);color:#fff;transition:background-color .15s,color .15s}
 .open:hover{background:var(--color);color:var(--ink)}

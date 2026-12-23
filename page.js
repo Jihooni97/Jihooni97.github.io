@@ -24,6 +24,7 @@ function card(app) {
       <h2>${app.name}</h2>
       <p>${app.text[lang]}</p>
       <p class="facts">${ready ? t('사용 가능', 'Available') : t('준비 중', 'Coming later')}, ${app.device[lang]}</p>
+      ${app.trial ? `<p class="facts"><a href="${app.trial.page}">${app.trial.text[lang]}</a>, ${app.trial.state[lang]}</p>` : ''}
       ${ready ? `<a class="open" href="${app.page}" aria-label="${app.name}, ${t('보러 가기', 'Take a look')}">${t('보러 가기', 'Take a look')}</a>`
               : `<span class="wait">${t('아직 만드는 중이에요', 'Still being made')}</span>`}
     </div></li>`;
