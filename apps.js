@@ -26,7 +26,7 @@ const APPS = [
     trial: {
       page: 'https://jihooni97.github.io/DotCrew/#windows',
       text: { ko: 'Windows 시험판', en: 'Windows trial' },
-      state: { ko: '실제 PC에서는 아직 확인 전', en: 'not yet tested on real PCs' },
+      state: { ko: '실제 PC에서 0.1.2까지 확인', en: 'tested on a real PC up to 0.1.2' },
     },
     note: { ko: 'DotCrew는 Anthropic, OpenAI와 관계없는 앱이에요.', en: 'DotCrew is not affiliated with Anthropic or OpenAI.' },
   },
